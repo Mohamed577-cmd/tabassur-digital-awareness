@@ -1,0 +1,82 @@
+@font-face {
+  font-family: 'Ko Khalaya';
+  src: url('/fonts/ko-khalaya-regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Ko Khalaya';
+  src: url('/fonts/ko-khalaya-semibold.woff2') format('woff2');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Ko Khalaya';
+  src: url('/fonts/ko-khalaya-bold.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Qahwa Arabic';
+  src: url('/fonts/qahwa-bold.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Qahwa Arabic';
+  src: url('/fonts/qahwa-black.woff2') format('woff2');
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'IBM Plex Mono';
+  src: url('/fonts/ibm-plex-mono-400.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'IBM Plex Mono';
+  src: url('/fonts/ibm-plex-mono-500.woff2') format('woff2');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'BIXIE';
+  src: url('/fonts/bixie-regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+:root {
+  --bg: #05080f;
+  --bg-2: #091321;
+  --surface: #0d1b2a;
+  --surface-2: #112438;
+  --blue: #1769ff;
+  --cyan: #36d9f5;
+  --text: #f1f5fa;
+  --text-2: #9aa9ba;
+  --muted: #6b7d92;
+  --line: rgba(154, 169, 186, 0.14);
+  --line-strong: rgba(154, 169, 186, 0.28);
+  --cyan-line: rgba(54, 217, 245, 0.42);
+  --blue-tint: rgba(23, 105, 255, 0.12);
+  --cyan-tint: rgba(54, 217, 245, 0.08);
+
+  --font-display: 'Qahwa Arabic', 'Ko Khalaya', sans-serif;
+  --font-body: 'Ko Khalaya', 'IBM Plex Mono', sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, monospace;
+  --font-stamp: 'BIXIE', 'Ko Khalaya', sans-serif;
+
+  --container: 1240px;
+  --gutter: clamp(20px, 4vw, 56px);
+  --section-space: clamp(88px, 10vw, 152px);
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
